@@ -1,2 +1,2 @@
 Welcome to the Multi-Target-Decision-Tree wiki!
-The aim of this project is to develop a decision tree that can learn regression and classification at the same time. this decision tree is a called a multi-target discrete continuous decision tree. the code is still in progress for final tests. 
+The aim of this project is to develop a decision tree that can learn regression and classification at the same time. this decision tree is called a multi-target discrete continuous decision tree (MTDT). the code is still in progress for final tests. 
